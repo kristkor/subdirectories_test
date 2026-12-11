@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velowerkstatt Kettenblatt | Reparatur, Verleih und Touren in Konstanz</title>
+<meta name="description" content="Fahrradreparatur am selben Tag, E-Bike-Verleih für Tagesausflüge und geführte Touren rund um den Bodensee. Termine auch samstags.">
+<!--
+  ConveyThis Gemini-first pair test de -> fr, 2026-12-11. Page: kristinkor.com/test-de2.html
+  Source language: German, target French. Every sentence is new text, so it goes to a provider instead of the shared cache.
+  Sections 5 and 6 are the point of this page: paragraphs with links, bold and italic inside
+  (the shape that went wrong on latinlink.ch), and "du" versus "Sie" register (French tu / vous).
+-->
+<script src="//cdn.conveythis.com/javascript/conveythis.js?api_key=pub_3ca04942aed72e306000b2a8d49a7252"></script>
+<style>
+  body { font-family: Georgia, serif; max-width: 860px; margin: 0 auto; padding: 0 16px 60px; color: #222; line-height: 1.6; }
+  nav a, footer a { margin-right: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { border: 1px solid #ddd; padding: 12px; }
+  button { margin: 4px 6px 4px 0; }
+  .note { background: #f4f4f4; padding: 8px 12px; }
+</style>
+</head>
+<body>
+
+<!-- 1. Navigation and short labels (one or two words, no context) -->
+<nav>
+  <a href="#werkstatt">Werkstatt</a>
+  <a href="#verleih">Verleih</a>
+  <a href="#touren">Touren</a>
+  <a href="#ueber">Über uns</a>
+  <a href="#kontakt">Kontakt</a>
+  <a href="#">Weiter</a>
+  <a href="#">Zurück</a>
+  <button>Jetzt buchen</button>
+  <button>Spenden</button>
+</nav>
+
+<!-- 2. Hero -->
+<h1>Dein Velo läuft wieder rund</h1>
+<p>Wir reparieren, was andere wegwerfen würden, und erklären dir dabei gern, was wir tun.</p>
+<button>Termin vereinbaren</button>
+<button>Preisliste ansehen</button>
+
+<!-- 3. Cards: prices with German number format, compounds -->
+<h2 id="werkstatt">Werkstatt</h2>
+<div class="grid">
+  <div class="card"><h3>Kleiner Service</h3><p>Bremsen einstellen, Schaltung justieren, Kette ölen.</p><p>49,00 €</p></div>
+  <div class="card"><h3>Großer Service</h3><p>Komplette Durchsicht inklusive Lagerprüfung und Probefahrt.</p><p>119,00 €</p></div>
+  <div class="card"><h3>Schlauchwechsel</h3><p>Während du einen Kaffee trinkst, meist in 20 Minuten.</p><p>ab 15,00 €</p></div>
+</div>
+
+<!-- 4. Ambiguous single words (traps: "Schloss" = bike lock, not castle; "Mantel" = tyre, not coat; "Steuersatz" = headset, not tax rate; "Ständer" = kickstand) -->
+<h2>Zubehör</h2>
+<ul>
+  <li>Schloss</li>
+  <li>Mantel</li>
+  <li>Steuersatz</li>
+  <li>Ständer</li>
+  <li>Klingel</li>
+  <li>Gepäckträger</li>
+</ul>
+
+<!-- 5. Paragraphs with inline links, bold and italic (the shape dns2 splits into pieces) -->
+<h2 id="verleih">Verleih</h2>
+<p>Am einfachsten reservierst du dein Rad über unser <a href="#formular">Online-Formular</a> und holst es dann am nächsten Morgen ab.</p>
+<p>Unsere E-Bikes eignen sich <strong>besonders für Familien</strong>, die gemeinsam den See umrunden möchten, ohne dass jemand <em>zurückbleibt</em>.</p>
+<p>Wer länger als drei Tage mietet, bekommt den vierten Tag geschenkt; Details findest du in unseren <a href="#agb">Mietbedingungen</a>.</p>
+<p>Wir arbeiten eng mit <a href="#partner">lokalen Hotels und Pensionen</a> zusammen und liefern die Räder auf Wunsch direkt vor die Tür.</p>
+
+<h2 id="touren">Touren</h2>
+<p>Die Tour beginnt am Hafen, führt <strong>über die Insel Reichenau</strong> und endet nach etwa 45 Kilometern wieder in der Altstadt.</p>
+<p>Unterwegs machst du Halt bei einem <a href="#hof">Obsthof</a>, auf dem du frischen Apfelsaft probieren kannst.</p>
+
+<!-- 6. FAQ in formal "Sie" register (French must use vous here, and tu elsewhere) -->
+<h2>Häufige Fragen</h2>
+<h3>Brauche ich einen Helm?</h3>
+<p>Wir empfehlen Ihnen dringend, einen Helm zu tragen. Leihhelme in allen Größen stellen wir Ihnen kostenlos zur Verfügung.</p>
+<h3>Was passiert bei einer Panne?</h3>
+<p>Rufen Sie uns einfach an. Innerhalb des Stadtgebiets sind wir in der Regel nach 30 Minuten bei Ihnen.</p>
+<h3>Kann ich die Buchung stornieren?</h3>
+<p>Bis 24 Stunden vor Mietbeginn können Sie kostenlos stornieren; danach berechnen wir 50 % des Mietpreises.</p>
+
+<!-- 7. Form labels and placeholders -->
+<h2 id="kontakt">Kontakt</h2>
+<form id="formular">
+  <label>Vorname <input placeholder="z. B. Lena"></label><br>
+  <label>E-Mail-Adresse <input placeholder="name@beispiel.de"></label><br>
+  <label>Ihre Nachricht <textarea placeholder="Wie können wir helfen?"></textarea></label><br>
+  <button type="submit">Absenden</button>
+</form>
+<p class="note">Vielen Dank! Wir melden uns innerhalb eines Werktags bei dir.</p>
+
+<!-- 8. Text already in French: must stay exactly as written -->
+<p>Bienvenue à nos amis de Suisse romande !</p>
+
+<!-- 9. Excluded block: must stay in German -->
+<p class="conveythis-no-translate">Velowerkstatt Kettenblatt GmbH · Hafenstraße 7 · 78462 Konstanz</p>
+
+<footer id="ueber">
+  <a href="#">Impressum</a>
+  <a href="#">Datenschutz</a>
+  <a href="#">Barrierefreiheit</a>
+  <p>© 2026 Velowerkstatt Kettenblatt. Alle Rechte vorbehalten.</p>
+</footer>
+
+</body>
+</html>
